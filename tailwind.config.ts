@@ -15,7 +15,7 @@ export default {
       colors: {
         page: '#F6F5F1',
         surface: '#FFFFFF',
-        night: { DEFAULT: '#16213E', soft: '#E8EBF3' },
+        night: { DEFAULT: '#16213E', soft: '#E8EBF3', deep: '#0B1226' },
         ink: '#1B1F2A',
         muted: '#56606F',
         line: '#DEDCD4',
