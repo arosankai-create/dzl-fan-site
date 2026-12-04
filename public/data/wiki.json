@@ -1,0 +1,15 @@
+[
+  {
+    "id": "sample-wiki-01",
+    "term": "（サンプル）用語",
+    "reading": "さんぷるようご",
+    "aliases": [],
+    "category": "term",
+    "summary": "動作確認用のダミーの説明です。",
+    "body": ["動作確認用のダミー本文です。"],
+    "related": [{ "type": "video", "id": "SAMPLE00001" }],
+    "dataStatus": "sample",
+    "sources": [],
+    "updatedAt": "2026-11-23"
+  }
+]

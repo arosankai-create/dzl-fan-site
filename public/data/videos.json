@@ -1,0 +1,15 @@
+[
+  {
+    "id": "SAMPLE00001",
+    "youtubeId": "SAMPLE00001",
+    "title": "（サンプル）動画タイトル",
+    "publishedAt": "2000-01-01",
+    "kind": "video",
+    "memberIds": ["sample-member-01"],
+    "seriesId": "sample-series-01",
+    "tags": ["サンプル"],
+    "dataStatus": "sample",
+    "sources": [],
+    "updatedAt": "2026-11-23"
+  }
+]

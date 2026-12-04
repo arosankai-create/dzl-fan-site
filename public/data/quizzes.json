@@ -1,0 +1,14 @@
+[
+  {
+    "id": "sample-quiz-01",
+    "question": "（サンプル）問題文です",
+    "choices": ["選択肢A", "選択肢B", "選択肢C"],
+    "answerIndex": 1,
+    "explanation": "動作確認用のダミーです。",
+    "difficulty": 1,
+    "tags": ["サンプル"],
+    "dataStatus": "sample",
+    "sources": [],
+    "updatedAt": "2026-11-23"
+  }
+]

@@ -1,0 +1,11 @@
+[
+  {
+    "id": "sample-series-01",
+    "title": "（サンプル）シリーズ",
+    "memberIds": ["sample-member-01"],
+    "status": "unknown",
+    "dataStatus": "sample",
+    "sources": [],
+    "updatedAt": "2026-11-23"
+  }
+]

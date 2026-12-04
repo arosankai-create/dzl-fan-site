@@ -1,0 +1,14 @@
+[
+  {
+    "id": "sample-event-01",
+    "title": "（サンプル）イベント",
+    "startAt": "2000-01-01T20:00:00+09:00",
+    "allDay": false,
+    "kind": "other",
+    "status": "unknown",
+    "memberIds": [],
+    "dataStatus": "sample",
+    "sources": [],
+    "updatedAt": "2026-11-23"
+  }
+]
